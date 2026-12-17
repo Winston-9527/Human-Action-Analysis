@@ -1,0 +1,4 @@
+R4 consistency check: LinearSVM accuracy vs reference/split_study.csv
+① random: rerun=0.983397, reference=0.983400, abs_diff=0.000003, tolerance=0.001
+④ subject: rerun=0.961356, reference=0.961400, abs_diff=0.000044, tolerance=0.001
+PASS

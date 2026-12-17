@@ -1,0 +1,20 @@
+R5 E3 reproduction comparison
+new=tasks/E001-rerun-audit-A001/out/e3_rerun_results/e3
+original=results/e3
+numeric_tolerance=0.0001
+
+corr_filter_cv.csv: 一致，max_numeric_diff=0
+lda_results.csv: 一致，max_numeric_diff=0
+pca_loading_share.csv: 一致，max_numeric_diff=0
+selection_curve_cv.csv: 一致，max_numeric_diff=0
+selection_final_test.csv: 不一致，max_numeric_diff=0.0003
+  - column test_acc: 1 numeric mismatches, first rows [4]
+  - column test_macro_p: 1 numeric mismatches, first rows [4]
+  - column test_macro_r: 1 numeric mismatches, first rows [4]
+  - column test_macro_f1: 1 numeric mismatches, first rows [4]
+summary.json: 一致，max_numeric_diff=0
+top20_features_by_method.csv: 一致，max_numeric_diff=0
+top50_composition_by_method.csv: 一致，max_numeric_diff=0
+top50_jaccard.csv: 一致，max_numeric_diff=0
+
+summary: 8/9 files consistent; inconsistent=1

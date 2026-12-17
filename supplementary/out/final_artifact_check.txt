@@ -1,0 +1,21 @@
+final artifact verification
+PASS | R4 csv rows=24 | 24
+PASS | R4 validation PASS | PASS
+PASS | R4 figure exists/nonempty | 137777
+PASS | R2 ci rows=4 | 4
+PASS | R2 family rows=15 | 15
+PASS | R2 consistency PASS | PASS
+PASS | R2 pred files=18 | 18
+PASS | R2 pred shapes/labels | shape=(2947,), labels 0..5
+PASS | R1 cv rows=50 | 50
+PASS | R1 test rows=10 | 10
+PASS | R1 summary rows=6 | 6
+PASS | R1 pred files=10 | 10
+PASS | R1 pred shapes/labels | shape=(2947,), labels 0..5
+PASS | R3 rows=12 | 12
+PASS | R3 pred files=10 | 10
+PASS | R3 pred shapes/labels | shape=(2947,), labels 0..5
+PASS | E3 rerun table/json files=9 | 9
+PASS | E3 rerun figures=6 | 6
+PASS | R5 compare exists | summary: 8/9 files consistent; inconsistent=1
+overall PASS

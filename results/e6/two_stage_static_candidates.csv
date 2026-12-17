@@ -1,0 +1,6 @@
+candidate,static_cv_f1,n_features
+LDA降维+kNN(全部特征),0.9399,561
+线性SVM(全部特征),0.939,561
+RBF-SVM(全部特征),0.9388,561
+LightGBM(全部特征),0.9374,561
+线性SVM(重力+angle+陀螺仪时域),0.9397,166

@@ -1,0 +1,6 @@
+,acc-time,acc-freq,acc-angle,gyro-time,gyro-freq
+F_all,27,20,1,1,1
+F_dyn_vs_static,20,18,0,6,6
+F_within_dynamic,30,20,0,0,0
+F_within_static,31,7,3,6,3
+F_sit_vs_stand,16,3,3,20,8

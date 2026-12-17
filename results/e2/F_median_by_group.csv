@@ -1,0 +1,7 @@
+sensor,domain,F_all,F_dyn_vs_static,F_within_dynamic,F_within_static,F_sit_vs_stand
+acc,angle,1582.2,1485.4,96.6,1591.4,156.8
+acc,freq,1720.0,6116.4,278.6,6.9,6.8
+acc,time,2222.5,3822.2,281.3,15.3,8.9
+gyro,angle,20.4,0.6,31.1,2.1,3.0
+gyro,freq,838.2,3190.0,132.0,7.3,12.9
+gyro,time,1672.3,7789.5,84.7,24.9,23.0

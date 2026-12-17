@@ -1,0 +1,20 @@
+R2 consistency check: test Macro-F1 vs results/e6/ablation_sensor_domain.csv
+全部特征 | 线性SVM: rerun=0.961450, original=0.961500, abs_diff=0.000050, OK
+全部特征 | LightGBM: rerun=0.948686, original=0.948700, abs_diff=0.000014, OK
+仅加速度 | 线性SVM: rerun=0.909873, original=0.909900, abs_diff=0.000027, OK
+仅加速度 | LightGBM: rerun=0.898368, original=0.898400, abs_diff=0.000032, OK
+仅陀螺仪 | 线性SVM: rerun=0.830825, original=0.830800, abs_diff=0.000025, OK
+仅陀螺仪 | LightGBM: rerun=0.857818, original=0.857800, abs_diff=0.000018, OK
+仅时域(含angle) | 线性SVM: rerun=0.959674, original=0.959700, abs_diff=0.000026, OK
+仅时域(含angle) | LightGBM: rerun=0.930874, original=0.930900, abs_diff=0.000026, OK
+仅频域 | 线性SVM: rerun=0.875470, original=0.875500, abs_diff=0.000030, OK
+仅频域 | LightGBM: rerun=0.923868, original=0.923900, abs_diff=0.000032, OK
+加速度-时域 | 线性SVM: rerun=0.898963, original=0.899000, abs_diff=0.000037, OK
+加速度-时域 | LightGBM: rerun=0.895533, original=0.895500, abs_diff=0.000033, OK
+加速度-频域 | 线性SVM: rerun=0.787959, original=0.788000, abs_diff=0.000041, OK
+加速度-频域 | LightGBM: rerun=0.815863, original=0.815900, abs_diff=0.000037, OK
+陀螺仪-时域 | 线性SVM: rerun=0.793637, original=0.793600, abs_diff=0.000037, OK
+陀螺仪-时域 | LightGBM: rerun=0.816313, original=0.816300, abs_diff=0.000013, OK
+陀螺仪-频域 | 线性SVM: rerun=0.755312, original=0.755300, abs_diff=0.000012, OK
+陀螺仪-频域 | LightGBM: rerun=0.785321, original=0.785300, abs_diff=0.000021, OK
+max_abs_diff=0.000050; tolerance=0.001; PASS

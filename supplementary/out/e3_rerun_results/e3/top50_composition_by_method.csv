@@ -1,0 +1,5 @@
+,acc-time,acc-freq,acc-angle,gyro-time,gyro-freq
+ANOVA-F,27,20,1,1,1
+互信息,24,16,1,9,0
+L1-逻辑回归,20,11,1,10,8
+LightGBM重要性,21,11,3,9,6
